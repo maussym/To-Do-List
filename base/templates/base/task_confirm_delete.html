@@ -1,0 +1,18 @@
+{% extends 'base/main.html' %}
+{% block content %}
+
+<div class="header-bar">
+    <a href="{% url 'tasks' %}">&#8592; Артқа</a>
+</div>
+
+<div class="card-body">
+    <form method="POST">
+        {% csrf_token %}
+        <p>Тапсырманы жоюды растайсын ба? <b>"{{task}}"</b> </p>
+        <input class="button" type="submit" value="Жою" />
+    </form>
+</div>
+
+
+
+{% endblock content %}
